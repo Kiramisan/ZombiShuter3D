@@ -1,0 +1,12 @@
+.git
+.gitignore
+.dockerignore
+__pycache__/
+*.pyc
+.venv/
+venv/
+docs/
+*.log
+.idea/
+.vscode/
+.devin/

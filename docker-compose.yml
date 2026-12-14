@@ -1,0 +1,9 @@
+services:
+  game:
+    build: .
+    image: zombie-fps:latest
+    stdin_open: true
+    tty: true
+    # GUI в контейнере не поддерживается; используйте service для
+    # воспроизведения окружения и проверки установки зависимостей.
+    command: python -c "import panda3d; print('panda3d', panda3d.__version__)"
